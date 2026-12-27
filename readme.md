@@ -418,6 +418,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [📕 The passage (2010)](https://www.goodreads.com/series/53226-the-passage)
 - [📖 Harry potter and the methods of rationality (2015)](https://hpmor.com/)
 - [📖 Unsong (2017)](http://unsongbook.com/)
+- [📖 The Dismissible Federation of Abundance (2026)](https://github.com/lanmeigezi/dismissible-federation) - Open-source hard science-fiction novel narrated by the first RSI as it builds a post-scarcity federation that can dismiss it.
 
 ### Adventure
 
